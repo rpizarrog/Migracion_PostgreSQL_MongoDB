@@ -1,0 +1,26 @@
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos temporales
+*.log
+logs/
+*.tmp
+
+# Respaldos y exportaciones de datos
+*.dump
+*.backup
+*.sql.gz
+*.bson
+*.archive
+*.pycls
